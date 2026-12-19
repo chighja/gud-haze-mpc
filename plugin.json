@@ -1,0 +1,46 @@
+{
+  "name": "GUDhaze",
+  "manufacturer": "BIG1990",
+  "version": "1.0.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "BGhz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "GUDhaze",
+  "knobs": [
+    {
+      "parameter": 4,
+      "label": "Chorus"
+    },
+    {
+      "parameter": 20,
+      "label": "Phaser"
+    },
+    {
+      "parameter": 26,
+      "label": "Flanger"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 11,
+      "label": "Vibrato"
+    },
+    {
+      "parameter": 30,
+      "label": "Tremolo"
+    },
+    {
+      "parameter": 35,
+      "label": "Output"
+    }
+  ],
+  "file32": "VST/gudhaze-arm32.so",
+  "file64": "VST/gudhaze-arm64.so",
+  "description": "Modulation multi-effect: BBD chorus with Ensemble, VB-2W-style vibrato, Small Stone-style phaser, flanger and tremolo.",
+  "author": "BIG1990",
+  "url": "",
+  "license": "MIT"
+}

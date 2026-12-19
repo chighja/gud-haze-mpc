@@ -1,0 +1,213 @@
+{
+  "kit": {
+    "theme": "amber",
+    "accent": "ffe0b050"
+  },
+  "pages": [
+    {
+      "name": "CHORUS",
+      "controls": [
+        {
+          "param": "Chorus On",
+          "widget": "switch"
+        },
+        {
+          "param": "Chorus Type",
+          "widget": "switch"
+        },
+        {
+          "param": "Chorus Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Ensemble",
+          "widget": "switch"
+        },
+        {
+          "param": "Ens Speed",
+          "widget": "knob"
+        },
+        {
+          "param": "Ens Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Chorus Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "BBD Grit",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        }
+      ],
+      "background": "bg_chorus.png"
+    },
+    {
+      "name": "SWEEP",
+      "controls": [
+        {
+          "param": "Phaser On",
+          "widget": "switch"
+        },
+        {
+          "param": "Phase Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Phase Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Phase Color",
+          "widget": "switch"
+        },
+        {
+          "param": "Phase Stages",
+          "widget": "switch"
+        },
+        {
+          "param": "Phase Mix",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Flanger On",
+          "widget": "switch"
+        },
+        {
+          "param": "Flange Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Flange Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Flange Manual",
+          "widget": "knob"
+        },
+        {
+          "param": "Flange FB",
+          "widget": "knob"
+        },
+        {
+          "param": "Flange Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Flange Shape",
+          "widget": "switch"
+        },
+        {
+          "widget": "empty"
+        }
+      ],
+      "background": "bg_sweep.png"
+    },
+    {
+      "name": "VIB TREM",
+      "controls": [
+        {
+          "param": "Vibrato On",
+          "widget": "switch"
+        },
+        {
+          "param": "Vib Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Rise Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Vib Mode",
+          "widget": "switch"
+        },
+        {
+          "param": "Vib Level",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Tremolo On",
+          "widget": "switch"
+        },
+        {
+          "param": "Trem Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Trem Depth",
+          "widget": "knob"
+        },
+        {
+          "param": "Trem Shape",
+          "widget": "switch"
+        },
+        {
+          "param": "Trem Stereo",
+          "widget": "knob"
+        },
+        {
+          "param": "Trem Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "Trem Div",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "widget": "empty"
+        }
+      ],
+      "background": "bg_vibtrem.png"
+    }
+  ],
+  "style": {
+    "background": "ff1e1022",
+    "accent": "fff2a08a",
+    "text": "fffbeee6",
+    "muted": "ffc9a4b0"
+  }
+}
